@@ -1,0 +1,13 @@
+{
+  "name": "project-doctor",
+  "version": "1.0.0",
+  "description": "Scans a project and reports health problems in plain English, with one-step fixes.",
+  "type": "module",
+  "bin": { "project-doctor": "./bin/project-doctor.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["project", "health", "doctor", "vibecoding", "cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
